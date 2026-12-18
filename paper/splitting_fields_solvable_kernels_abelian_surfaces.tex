@@ -32,20 +32,27 @@
 \subjclass[2020]{Primary 11G10, 11R45; Secondary 11F80, 20D10}
 \keywords{Sato--Tate groups, abelian surfaces, splitting fields of Frobenius polynomials, Chebotarev density theorem, solvable extensions}
 
+\newcommand{\chronitem}[1]{\par\noindent\hangindent=2em\hangafter=1\hspace*{1em}\makebox[1em][l]{\textbullet}#1}
+
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.1\baselineskip}
-\footnotesize First version: December 18, 2026. This version: December 18, 2026.
+\footnotesize $\vphantom{1}$First version: December 17, 2026.\footnotemark[1]\quad This version: December 18, 2026.
 \end{center}
 \vspace{0.35\baselineskip}
 
 \begin{abstract}
-This is Part~II of a series on Chebotarev--Sato--Tate laws for abelian surfaces in towers of number fields. For $r$ abelian surfaces with real multiplication or two elliptic factors whose $2r$ geometric planes are pairwise projectively independent, the simultaneous splitting field of the Frobenius polynomials over a fixed field containing the coefficient fields has degree $4^r$ at a set of primes of conditional natural density one, in every positive-density class with prescribed components. The individual splitting groups are the intransitive Klein group and the dihedral group of order eight on the ordered component, and the transitive Klein group on the exchanging component. For the restriction of scalars of a non-CM elliptic curve along a quadratic extension, with geometrically nonisogenous conjugates, we give a two-primary line-induction criterion on solvable kernels. The semicircle laws of Part~I hold on positive unions of the resulting parts, and for an unrestricted kernel the inert trace has second moment one in each exchanging class. Over $\mathbb Q$, for a mixed point field whose imaginary quadratic ordering field is the whole totally real or CM part of its solvable closure, the groups reachable under the full native line criterion have exactly the orders twice an odd number; every finite group of such an order occurs, with unbounded Fitting height. A two-primary centralizer condition extends the joint laws of Part~I to such solvable kernels. We also treat individual cycles of primes in fields of general degree. Selected steps of the proofs are verified in Lean.\footnotemark
+This is Part~II of a series on Chebotarev--Sato--Tate laws for abelian surfaces in towers of number fields. For $r$ abelian surfaces with real multiplication or two elliptic factors whose $2r$ geometric planes are pairwise projectively independent, the simultaneous splitting field of the Frobenius polynomials over a fixed field containing the coefficient fields has degree $4^r$ at a set of primes of conditional natural density one, in every positive-density class with prescribed components. The individual splitting groups are the intransitive Klein group and the dihedral group of order eight on the ordered component, and the transitive Klein group on the exchanging component. For the restriction of scalars of a non-CM elliptic curve along a quadratic extension, with geometrically nonisogenous conjugates, we give a two-primary line-induction criterion on solvable kernels. The semicircle laws of Part~I hold on positive unions of the resulting parts, and for an unrestricted kernel the inert trace has second moment one in each exchanging class. Over $\mathbb Q$, for a mixed point field whose imaginary quadratic ordering field is the whole totally real or CM part of its solvable closure, the groups reachable under the full native line criterion have exactly the orders twice an odd number; every finite group of such an order occurs, with unbounded Fitting height. A two-primary centralizer condition extends the joint laws of Part~I to such solvable kernels. We also treat individual cycles of primes in fields of general degree. To the extent permitted by Mathlib, the main results are verified in Lean.\footnotemark[2]
 \end{abstract}
-\footnotetext{The arithmetic conclusions of Theorems C and D remain outside the formalization. The Lean 4 proofs were checked with \texttt{lake comparator} using \texttt{nanoda} 0.4.32. They include the degree $4^r$ of the simultaneous splitting field of $r$ Frobenius quartics with independent radicands in (5.2), the subgroup attached to each part in Section 6.1(a), the finite group argument for (6.14), and the embedding of solvable groups in Section 6.7. The code is at \url{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v1/lean}}
+\footnotetext[1]{Public chronology (all times UTC):
+\chronitem{\textbf{2026-12-17, 21:53 UTC --- v1 (Zenodo / DataCite DOI, first public release):} Registered \href{https://doi.org/10.5281/zenodo.25330831}{doi:10.5281/zenodo.25330831} (latest version at \href{https://doi.org/10.5281/zenodo.25330830}{doi:10.5281/zenodo.25330830}).}
+\chronitem{\textbf{2026-12-18, 00:46 UTC --- v1 (GitHub):} PDF, \LaTeX{} source and Lean 4 formalization posted on \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v1}{GitHub} (tag v1).}
+\chronitem{\textbf{2026-12-18, 16:47 UTC --- v2 (Zenodo / DataCite DOI):} Registered \href{https://doi.org/10.5281/zenodo.25388312}{doi:10.5281/zenodo.25388312} (the same text is on \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2}{GitHub} as tag v2). The mathematics is unchanged; v2 updates the page-one description of the Lean formalization and the acknowledgments.}}
+\footnotetext[2]{To the extent permitted by Mathlib, the main results are verified in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean}). Details: The following are verified: the degree $4^r$ of the simultaneous splitting field of $r$ Frobenius quartics with independent radicands in (5.2), and its density-one form, given the Chebotarev bounds of Section~5.1 as hypotheses; the subgroup attached to each part in Section~6.1(a); the finite group argument for (6.14); and the embedding of solvable groups in Section~6.7. Mathlib has no Galois representations of abelian varieties, no Chebotarev density theorem and no automorphic $L$-functions, so the arithmetic conclusions of Theorems C and D remain outside Lean.}
+\setcounter{footnote}{2}
 
 \section*{Introduction}
 
@@ -1338,7 +1345,7 @@ The first is $o(\log(1/(\sigma-1)))$ by partial summation. The second is $O(\log
 
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \begin{thebibliography}{99}
 

@@ -1,9 +1,11 @@
 # Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1` (December 18, 2026)
+**Release:** `v2` (December 18, 2026; first version `v1`, December 17, 2026)  
+**Preprint:** [Zenodo (`v2`): 10.5281/zenodo.25388312](https://doi.org/10.5281/zenodo.25388312) · [Zenodo (`v1`): 10.5281/zenodo.25330831](https://doi.org/10.5281/zenodo.25330831) · [latest version: 10.5281/zenodo.25330830](https://doi.org/10.5281/zenodo.25330830)  
+**Lean 4 formalization (`v2`):** https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean
 
-This repository contains the frozen manuscript ([`paper/splitting_fields_solvable_kernels_abelian_surfaces_v1.pdf`](paper/splitting_fields_solvable_kernels_abelian_surfaces_v1.pdf), `v1`), public LaTeX source ([`paper/splitting_fields_solvable_kernels_abelian_surfaces.tex`](paper/splitting_fields_solvable_kernels_abelian_surfaces.tex)), and Lean 4 formalization companion (`lean/` and `comparator/`) for *Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface* (Part II of a four-paper series on Chebotarev–Sato–Tate laws for abelian surfaces in number field towers).
+This repository contains the frozen manuscript ([`paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf`](paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf), `v2`; `v1` preserved alongside), public LaTeX source ([`paper/splitting_fields_solvable_kernels_abelian_surfaces.tex`](paper/splitting_fields_solvable_kernels_abelian_surfaces.tex)), and Lean 4 formalization companion (`lean/` and `comparator/`) for *Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface* (Part II of a four-paper series on Chebotarev–Sato–Tate laws for abelian surfaces in number field towers).
 
 ## Summary
 
@@ -13,15 +15,16 @@ For `r` abelian surfaces with real multiplication or two elliptic factors whose 
 
 | Path | Description |
 | --- | --- |
-| `paper/splitting_fields_solvable_kernels_abelian_surfaces_v1.pdf` | Frozen `v1` manuscript PDF (Part II, 53 pages) |
-| `paper/splitting_fields_solvable_kernels_abelian_surfaces.tex` | Public LaTeX source for Part II `v1` |
+| `paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf` | Frozen `v2` manuscript PDF (Part II, 54 pages) |
+| `paper/splitting_fields_solvable_kernels_abelian_surfaces_v1.pdf` | Frozen `v1` manuscript PDF (Part II, 53 pages, preserved) |
+| `paper/splitting_fields_solvable_kernels_abelian_surfaces.tex` | Public LaTeX source for Part II `v2` |
 | `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`38` mapped declarations across `18` `.lean` files, `0` custom axioms, `0` cited axioms) |
 | `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
 | `SHA256SUMS` | SHA-256 checksums for the manuscript, source, repository metadata, and frozen statement digest |
 
 ## Lean 4 Verification Scope
 
-- **Scope (`38` mapped declarations across `38` mapped rows of `45` total rows: `37` unconditional + `1` conditional on `GeometricBound`, `0` custom axioms, `0` cited axioms; arithmetic conclusions of Theorems C and D remain in paper):** The arithmetic conclusions of Theorems C and D remain outside the formalization. Selected algebraic and finite group-theoretic steps are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) from Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and checked with `lake comparator` using `nanoda 0.4.32`, including the degree `4ʳ` of the simultaneous splitting field of `r` Frobenius quartics with independent radicands in `(5.2)` (and density-`1` simultaneous splitting given `GeometricBound`), the subgroup attached to each part in Section 6.1(a), the finite group argument for `(6.14)`, the embedding of solvable groups in Section 6.7, and the prime-cycle integrals and appendix identities of Section 7 and Appendices A–B. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
+- **Scope (`38` mapped declarations across `38` mapped rows of `45` total rows: `37` unconditional + `1` conditional on `GeometricBound`, `0` custom axioms, `0` cited axioms; arithmetic conclusions of Theorems C and D remain in paper):** The arithmetic conclusions of Theorems C and D remain outside the formalization. To the extent permitted by Mathlib, the main results are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) from Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and checked with `lake comparator` using `nanoda 0.4.32`, including the degree `4ʳ` of the simultaneous splitting field of `r` Frobenius quartics with independent radicands in `(5.2)` (and density-`1` simultaneous splitting given `GeometricBound`), the subgroup attached to each part in Section 6.1(a), the finite group argument for `(6.14)`, the embedding of solvable groups in Section 6.7, and the prime-cycle integrals and appendix identities of Section 7 and Appendices A–B. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
 
 ## How to Verify
 
