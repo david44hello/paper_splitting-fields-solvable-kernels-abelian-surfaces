@@ -1,30 +1,26 @@
 # Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface
 
-**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v2` (December 18, 2026; first version `v1`, December 17, 2026)  
-**Preprint:** [Zenodo (`v2`): 10.5281/zenodo.25388312](https://doi.org/10.5281/zenodo.25388312) · [Zenodo (`v1`): 10.5281/zenodo.25330831](https://doi.org/10.5281/zenodo.25330831) · [latest version: 10.5281/zenodo.25330830](https://doi.org/10.5281/zenodo.25330830)  
-**Lean 4 formalization (`v2`):** https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean
-
-This repository contains the frozen manuscript ([`paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf`](paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf), `v2`; `v1` preserved alongside), public LaTeX source ([`paper/splitting_fields_solvable_kernels_abelian_surfaces.tex`](paper/splitting_fields_solvable_kernels_abelian_surfaces.tex)), and Lean 4 formalization companion (`lean/` and `comparator/`) for *Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface* (Part II of a four-paper series on Chebotarev–Sato–Tate laws for abelian surfaces in number field towers).
+**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/WAGQQ.YMGUI  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25566214  
+**Zenodo (all versions):** https://doi.org/10.5281/zenodo.25330830  
+**Hexagon:** https://hexagonmath.org/2612.04533  
 
 ## Summary
 
-For `r` abelian surfaces with real multiplication or two elliptic factors whose `2r` geometric planes are pairwise projectively independent, the simultaneous splitting field of the Frobenius polynomials over a fixed field containing the coefficient fields is shown to have degree `4ʳ` at a set of primes of conditional natural density one, in every positive-density class with prescribed components; the individual splitting groups are the intransitive Klein group and the dihedral group of order eight on the ordered component, and the transitive Klein group on the exchanging component. For the restriction of scalars of a non-CM elliptic curve along a quadratic extension with geometrically nonisogenous conjugates, a two-primary line-induction criterion on solvable kernels carries the semicircle laws of Part I to positive unions of parts, and for an unrestricted kernel the inert trace has second moment one in each exchanging class. Over `ℚ`, for a mixed point field whose imaginary quadratic ordering field is the whole totally real or CM part of its solvable closure, the groups reachable under the full native line criterion have precisely the orders twice an odd number, with every finite group of such an order occurring and unbounded Fitting height. A two-primary centralizer condition extends the joint laws of Part I to such solvable kernels, and individual cycles of primes in fields of general degree are also treated.
+Part II of a series on Chebotarev–Sato–Tate laws for abelian surfaces in towers of number fields. We prove that for `r` abelian surfaces with real multiplication or two elliptic factors whose `2r` geometric planes are pairwise projectively independent, the simultaneous Frobenius splitting field has degree `4^r` at conditional natural density one, and we develop a two-primary line-induction and centralizer criterion extending the joint semicircle laws of Part I to solvable kernels.
 
 ## Repository Contents
 
-| Path | Description |
-| --- | --- |
-| `paper/splitting_fields_solvable_kernels_abelian_surfaces_v2.pdf` | Frozen `v2` manuscript PDF (Part II, 54 pages) |
-| `paper/splitting_fields_solvable_kernels_abelian_surfaces_v1.pdf` | Frozen `v1` manuscript PDF (Part II, 53 pages, preserved) |
-| `paper/splitting_fields_solvable_kernels_abelian_surfaces.tex` | Public LaTeX source for Part II `v2` |
-| `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`38` mapped declarations across `18` `.lean` files, `0` custom axioms, `0` cited axioms) |
-| `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
-| `SHA256SUMS` | SHA-256 checksums for the manuscript, source, repository metadata, and frozen statement digest |
+- `paper/splitting_fields_solvable_kernels_abelian_surfaces_v3.pdf` — Frozen `v3` manuscript PDF (53 pages).
+- `paper/splitting_fields_solvable_kernels_abelian_surfaces_v3.tex` — Public LaTeX source for `v3`.
+- `lean/`, `comparator/` — Pure-Mathlib Lean 4 companion and `lake comparator` challenge harness (pinned at tag [`v2`](https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean), Apache License 2.0).
+- Earlier releases: tags [`v1`](https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v1), [`v2`](https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2).
 
-## Lean 4 Verification Scope
+## Lean 4 Verification
 
-- **Scope (`38` mapped declarations across `38` mapped rows of `45` total rows: `37` unconditional + `1` conditional on `GeometricBound`, `0` custom axioms, `0` cited axioms; arithmetic conclusions of Theorems C and D remain in paper):** The arithmetic conclusions of Theorems C and D remain outside the formalization. To the extent permitted by Mathlib, the main results are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) from Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and checked with `lake comparator` using `nanoda 0.4.32`, including the degree `4ʳ` of the simultaneous splitting field of `r` Frobenius quartics with independent radicands in `(5.2)` (and density-`1` simultaneous splitting given `GeometricBound`), the subgroup attached to each part in Section 6.1(a), the finite group argument for `(6.14)`, the embedding of solvable groups in Section 6.7, and the prime-cycle integrals and appendix identities of Section 7 and Appendices A–B. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
+Lean 4 source: https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean (checked with `lake comparator` using `nanoda` 0.4.32). 36 of 38 checked statements are proved unconditionally (six Section 5 multiquadratic, simultaneous splitting-degree, quartic-radicand, trace-count, and splitting-group results, thirteen Section 6 part-partition, solvable finite-group realization, sign-kernel, involution-conjugacy, centralizer-test, obstruction-example, and folded-semicircle results, eight Section 7 cosine-integral, Fourier-coefficient, integer-vector, direction, and Chebyshev-positivity results, three Appendix A phase, path-form, and character-identity results, and six Appendix B exponent, recurrence, Hasse-coefficient, polynomial-row, trace-determinant, and mod-11 curve results), and 2 (the density-one splitting-degree statement of Theorem C and the twice-odd index statement of Section 6.8(c)) are proved from unformalized results of this paper (geometric upper-density Chebotarev bounds of Section 5.1 on nonempty radicand-product square events and eventually nonempty samples for Theorem C, and the native-containment step of Section 6.1 and subnormal generation by complex conjugation for Section 6.8(c)), passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The arithmetic content of Theorems C and D, Galois representations, Chebotarev–Sato–Tate laws on solvable kernels, field constructions and Fitting height in Section 6.7, analytic arguments of Sections 5.2–7.4, Lemma A.1, Propositions A.2–A.4, and completed L-function equations of Appendix B are not formalized as stated.
 
 ## How to Verify
 

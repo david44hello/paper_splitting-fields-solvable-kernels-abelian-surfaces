@@ -8,7 +8,7 @@
 \usepackage{tikz,pgfplots}
 \pgfplotsset{compat=1.18}
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric}
-\usepackage[colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue!70!black]{hyperref}
+\usepackage[colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue]{hyperref}
 
 \hypersetup{
   pdftitle={Hidden Symmetries Quadruple With Each Independent Two-Plane Abelian Surface},
@@ -34,24 +34,30 @@
 
 \newcommand{\chronitem}[1]{\par\noindent\hangindent=2em\hangafter=1\hspace*{1em}\makebox[1em][l]{\textbullet}#1}
 
+\usepackage{xurl}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.1\baselineskip}
-\footnotesize $\vphantom{1}$First version: December 17, 2026.\footnotemark[1]\quad This version: December 18, 2026.
+\footnotesize \href{https://doi.org/10.5281/zenodo.25388312}{December 17, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/WAGQQ.YMGUI}{mathpreprints.org/WAGQQ.YMGUI}
 \end{center}
 \vspace{0.35\baselineskip}
 
 \begin{abstract}
-This is Part~II of a series on Chebotarev--Sato--Tate laws for abelian surfaces in towers of number fields. For $r$ abelian surfaces with real multiplication or two elliptic factors whose $2r$ geometric planes are pairwise projectively independent, the simultaneous splitting field of the Frobenius polynomials over a fixed field containing the coefficient fields has degree $4^r$ at a set of primes of conditional natural density one, in every positive-density class with prescribed components. The individual splitting groups are the intransitive Klein group and the dihedral group of order eight on the ordered component, and the transitive Klein group on the exchanging component. For the restriction of scalars of a non-CM elliptic curve along a quadratic extension, with geometrically nonisogenous conjugates, we give a two-primary line-induction criterion on solvable kernels. The semicircle laws of Part~I hold on positive unions of the resulting parts, and for an unrestricted kernel the inert trace has second moment one in each exchanging class. Over $\mathbb Q$, for a mixed point field whose imaginary quadratic ordering field is the whole totally real or CM part of its solvable closure, the groups reachable under the full native line criterion have exactly the orders twice an odd number; every finite group of such an order occurs, with unbounded Fitting height. A two-primary centralizer condition extends the joint laws of Part~I to such solvable kernels. We also treat individual cycles of primes in fields of general degree. To the extent permitted by Mathlib, the main results are verified in Lean.\footnotemark[2]
+This is Part~II of a series on Chebotarev--Sato--Tate laws for abelian surfaces in towers of number fields. For $r$ abelian surfaces with real multiplication or two elliptic factors whose $2r$ geometric planes are pairwise projectively independent, the simultaneous splitting field of the Frobenius polynomials over a fixed field containing the coefficient fields has degree $4^r$ at a set of primes of conditional natural density one, in every positive-density class with prescribed components. The individual splitting groups are the intransitive Klein group and the dihedral group of order eight on the ordered component, and the transitive Klein group on the exchanging component. For the restriction of scalars of a non-CM elliptic curve along a quadratic extension, with geometrically nonisogenous conjugates, we give a two-primary line-induction criterion on solvable kernels. The semicircle laws of Part~I hold on positive unions of the resulting parts, and for an unrestricted kernel the inert trace has second moment one in each exchanging class. Over $\mathbb Q$, for a mixed point field whose imaginary quadratic ordering field is the whole totally real or CM part of its solvable closure, the groups reachable under the full native line criterion have exactly the orders twice an odd number; every finite group of such an order occurs, with unbounded Fitting height. A two-primary centralizer condition extends the joint laws of Part~I to such solvable kernels. We also treat individual cycles of primes in fields of general degree.\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{Public chronology (all times UTC):
-\chronitem{\textbf{2026-12-17, 21:53 UTC --- v1 (Zenodo / DataCite DOI, first public release):} Registered \href{https://doi.org/10.5281/zenodo.25330831}{doi:10.5281/zenodo.25330831} (latest version at \href{https://doi.org/10.5281/zenodo.25330830}{doi:10.5281/zenodo.25330830}).}
-\chronitem{\textbf{2026-12-18, 00:46 UTC --- v1 (GitHub):} PDF, \LaTeX{} source and Lean 4 formalization posted on \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v1}{GitHub} (tag v1).}
-\chronitem{\textbf{2026-12-18, 16:47 UTC --- v2 (Zenodo / DataCite DOI):} Registered \href{https://doi.org/10.5281/zenodo.25388312}{doi:10.5281/zenodo.25388312} (the same text is on \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2}{GitHub} as tag v2). The mathematics is unchanged; v2 updates the page-one description of the Lean formalization and the acknowledgments.}}
-\footnotetext[2]{To the extent permitted by Mathlib, the main results are verified in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean}). Details: The following are verified: the degree $4^r$ of the simultaneous splitting field of $r$ Frobenius quartics with independent radicands in (5.2), and its density-one form, given the Chebotarev bounds of Section~5.1 as hypotheses; the subgroup attached to each part in Section~6.1(a); the finite group argument for (6.14); and the embedding of solvable groups in Section~6.7. Mathlib has no Galois representations of abelian varieties, no Chebotarev density theorem and no automorphic $L$-functions, so the arithmetic conclusions of Theorems C and D remain outside Lean.}
+{\renewcommand{\footnotesize}{\fontsize{5.1}{5.6}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}[topsep=1pt,itemsep=0pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-17, 21:53 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25330831}{doi:10.5281/zenodo.25330831} (latest \href{https://doi.org/10.5281/zenodo.25330830}{25330830}) $\cdot$ \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v1}{GitHub v1} $\cdot$ \href{https://hexagonmath.org/2612.04533}{Hexagon 2612.04533}
+\item \textbf{2026-12-18, 16:47 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25388312}{doi:10.5281/zenodo.25388312} $\cdot$ \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2}{GitHub v2}
+\item \textbf{2026-12-23, 12:40 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25566214}{doi:10.5281/zenodo.25566214} $\cdot$ \href{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v3}{GitHub v3}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_splitting-fields-solvable-kernels-abelian-surfaces/tree/v2/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 36 of 38 checked statements are proved unconditionally (six~Section~5 multiquadratic, simultaneous splitting-degree, quartic-radicand, trace-count, and splitting-group results, thirteen~Section~6 part-partition, solvable finite-group realization, sign-kernel, involution-conjugacy, centralizer-test, obstruction-example, and folded-semicircle results, eight~Section~7 cosine-integral, Fourier-coefficient, integer-vector, direction, and Chebyshev-positivity results, three~Appendix~A phase, path-form, and character-identity results, and six~Appendix~B exponent, recurrence, Hasse-coefficient, polynomial-row, trace-determinant, and mod-11 curve results), and 2 (the density-one splitting-degree statement of~Theorem~C and the twice-odd index statement of~Section~6.8(c)) are proved from unformalized results of this paper (geometric upper-density Chebotarev bounds of~Section~5.1 on nonempty radicand-product square events and eventually nonempty samples for~Theorem~C, and the native-containment step of~Section~6.1 and subnormal generation by complex conjugation for~Section~6.8(c)), passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). The arithmetic content of~Theorems~C and~D, Galois representations, Chebotarev--Sato--Tate laws on solvable kernels, field constructions and Fitting height in~Section~6.7, analytic arguments of~Sections~5.2--7.4, Lemma~A.1, Propositions~A.2--A.4, and completed L-function equations of~Appendix~B are not formalized as stated.}
+}
 \setcounter{footnote}{2}
 
 \section*{Introduction}
@@ -1345,7 +1351,7 @@ The first is $o(\log(1/(\sigma-1)))$ by partial summation. The second is $O(\log
 
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{99}
 
